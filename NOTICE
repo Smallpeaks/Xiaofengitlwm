@@ -1,0 +1,23 @@
+2.5.3 Xiaofeng Integration Notice
+
+Copyright © 2026 Xiaofeng. All rights reserved.
+Created by Xiaofeng on 2026/11/8.
+
+The bundle-facing copyright is the Xiaofeng notice above. Upstream attribution is
+centralized here rather than exposed through XFUpstreamCopyright or other legacy
+bundle display fields.
+
+Upstream and third-party notices retained for license compliance:
+
+- Copyright © 2026 laobamac. Based on AirportItlwm by OpenIntelWireless.
+- Copyright © 2020 钟先耀. All rights reserved.
+- OpenIntelWireless, itlwm, AirportItlwm, OpenBSD, Linux, Intel, and other
+  contributors retain their respective rights and attributions.
+
+The applicable upstream license text is provided in LICENSE. Intel firmware
+license terms are provided in iwlwifi-firmware-license. Additional upstream
+copyright and license notices that differ from the two consolidated display
+lines above remain in their respective source files.
+
+Source files that formerly displayed the two consolidated lines now refer to
+this NOTICE. This file must accompany redistributed source and driver bundles.
