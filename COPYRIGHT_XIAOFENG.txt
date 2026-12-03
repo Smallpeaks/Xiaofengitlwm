@@ -1,0 +1,6 @@
+Copyright © 2026 Xiaofeng. All rights reserved.
+Created by Xiaofeng on 2026/11/8.
+
+These notices apply to the 2.7.0 integration, feature controls, device policy,
+firmware manifest, and other original modifications. Upstream and third-party
+copyright and license notices are retained as required by their licenses.
