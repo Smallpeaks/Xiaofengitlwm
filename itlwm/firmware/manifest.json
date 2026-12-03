@@ -1,0 +1,416 @@
+{
+  "manifest_version": 1,
+  "driver_version": "2.7.0",
+  "created_by": "Created by Xiaofeng on 2026/11/8.",
+  "copyright": "Copyright © 2026 Xiaofeng. All rights reserved.",
+  "audit_date": "2026-12-03",
+  "upstream": "https://gitlab.com/kernel-firmware/linux-firmware",
+  "license": "LICENCE.iwlwifi_firmware",
+  "abi_policy": "Only resources compatible with the implemented firmware command ABI are updated; newer incompatible API generations are not substituted.",
+  "supported_ucode_api": {
+    "mld_bz_gl": [
+      109,
+      107,
+      92,
+      86
+    ],
+    "legacy_ax_so_cc_qu_ty": [
+      68,
+      89
+    ],
+    "iwm": [
+      17,
+      29,
+      36,
+      46
+    ],
+    "iwn": [
+      2,
+      4,
+      5,
+      6
+    ]
+  },
+  "newer_api_evaluation": [
+    {
+      "api": 109,
+      "upstream_file": "iwlwifi-gl-c0-fm-c0-c109.ucode",
+      "decision": "selected",
+      "reason": "Core 109 = core 107 plus LINK_CONFIG v9, RX_MPDU v10, SCAN_ITER_COMPLETE v3, MCC_CHUB v2, LARI v15. LINK v9 is sent as the 208 B online mirror (same layout as v2/v8, no conversion). LINK v9 gate and candidate list ported onto the pmfix 2.5.3 baseline; blob sha 36cead095dd046d9f8718684ced09215e478ef09a49ba5ceb759a31e978021d8 (core24.90-59)."
+    },
+    {
+      "api": 108,
+      "upstream_file": "iwlwifi-gl-c0-fm-c0-c108.ucode",
+      "decision": "not-selected",
+      "reason": "Intermediate core24.80-40 build, 2,092,248 B, sha256 69f8d469f3ebce41b6f75c0f7be835b857ceabf65df19f66efc4c4d499dbfff9. Superseded by verified c109; blob kept in 固件备份/c108评估/ as a middle candidate fallback."
+    },
+    {
+      "api": 107,
+      "upstream_file": "iwlwifi-gl-c0-fm-c0-c107.ucode",
+      "decision": "fallback",
+      "reason": "Core 107 ABI: MAC_CONFIG v4, LINK_CONFIG v8, STA_CONFIG v3, SCAN v18; verified on BE200 under pmfix 2.5.3. Kept as the fallback right behind c109 (itlwm_gl_api=107 pins it)."
+    },
+    {
+      "api": 98,
+      "decision": "not-selected",
+      "reason": "MLD firmware command ABI generation unsupported by this driver; requires PHY/LINK/STA command versions not implemented."
+    },
+    {
+      "api": 101,
+      "decision": "not-selected",
+      "reason": "Unsupported MLD API generation; substitution would break the firmware init handshake."
+    },
+    {
+      "api": 102,
+      "upstream_file": "iwlwifi-bz-b0-fm-c0-c102.ucode",
+      "decision": "not-selected",
+      "reason": "Core102 API generation is newer than the implemented command ABI (max 92). Retained only as a future porting target, not substituted."
+    }
+  ],
+  "file_count": 47,
+  "files": [
+    {
+      "file": "iwlwifi-Qu-b0-hr-b0-68.ucode",
+      "bytes": 1355836,
+      "sha256": "09cd336771bad4fc41184131c805abc3e136061f9e3fb5f92bcac687a3f3976d",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/20221214/iwlwifi-Qu-b0-hr-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-Qu-b0-jf-b0-68.ucode",
+      "bytes": 1275268,
+      "sha256": "15167f513e2596e82b34a99aa73783e5dfe5a713c289baf3adbe9809c90131f5",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-Qu-b0-jf-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-Qu-c0-hr-b0-68.ucode",
+      "bytes": 1355852,
+      "sha256": "80a25e1c86872f811a52fb6022f3f1182e2b4ec641954183aa20f492ab4055fb",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/20221214/iwlwifi-Qu-c0-hr-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-Qu-c0-jf-b0-68.ucode",
+      "bytes": 1275284,
+      "sha256": "08ecd3782784deb0c2d397d169b444adc93257f984b4c0133a9058cda53570bd",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-Qu-c0-jf-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-QuZ-a0-hr-b0-68.ucode",
+      "bytes": 1355800,
+      "sha256": "b2ecffd017e337712a37d7b54ab73c1296dd9752df58ed3258aa9b4ed79cec31",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-QuZ-a0-hr-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-QuZ-a0-jf-b0-68.ucode",
+      "bytes": 1275264,
+      "sha256": "76bcb0a3d5e744b75833c3b1d5512231c37f52f56aee5d3f0830c554bfb3825b",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-QuZ-a0-jf-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-bz-b0-fm-c0-92.ucode",
+      "bytes": 1926176,
+      "sha256": "820f9fb78e43b424befdc2d9253e2b56f9d2bb250d8a42217d9bb1d8b6d7957d",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-bz-b0-fm-c0-92.ucode"
+    },
+    {
+      "file": "iwlwifi-bz-b0-fm-c0.pnvm",
+      "bytes": 295356,
+      "sha256": "2da92f02418fbde8d8210eb582d9697faa222f8ee2da229e29b8a108ea5c4c5c",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "2ce1c7c2b8a035c0d472c6a15b7244fe41ded0428369442e62d1d3558cf07071",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-bz-b0-fm-c0.pnvm"
+    },
+    {
+      "file": "iwlwifi-bz-b0-gf-a0-92.ucode",
+      "bytes": 1757392,
+      "sha256": "d7f6592b0c0e425fe6eec9658e4d79fd77b9199b3b0456a4ec8f81c8ad68457b",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode"
+    },
+    {
+      "file": "iwlwifi-bz-b0-gf-a0.pnvm",
+      "bytes": 55208,
+      "sha256": "f9d1db89359af5426d4b912eddbccc29260c98991ea2b5be07154519198f3572",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "9214ffc556f574c8656e123a639c19a06e04e4fd6b1d134b935ca07e2d9fc0bb",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm"
+    },
+    {
+      "file": "iwlwifi-cc-a0-68.ucode",
+      "bytes": 1314392,
+      "sha256": "4847c55420863d20d111b6a72f1fe2cf9ecd143081c57353020099be6e2af40c",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-cc-a0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0-86.ucode",
+      "bytes": 1840116,
+      "sha256": "6b1e8d640327ca05b33830499a8ac356d12973d3f3ae550e2d86bdf80a53d736",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-gl-c0-fm-c0-86.ucode"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0-92.pnvm",
+      "bytes": 295036,
+      "sha256": "f481e3b0403ca43a0a444b01c04fa4d1582868afcb026b1e697905f0039ccfa3",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "c528e7d9daa76d51e4ab11ae0814ca6461ebe4fde7c07272cd26e583e11ea7c1",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0-92.ucode",
+      "bytes": 1913128,
+      "sha256": "c7092f1f78676f9e9c2c4d12716401db2116b009c5d7c464e8387c5b1c645d6f",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-gl-c0-fm-c0-92.ucode"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0.pnvm",
+      "bytes": 295036,
+      "sha256": "f481e3b0403ca43a0a444b01c04fa4d1582868afcb026b1e697905f0039ccfa3",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "f486587db1edde8791665dc27d263d907890fcdf16cc8f8fb254cacd360d4a6e",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm"
+    },
+    {
+      "file": "iwlwifi-so-a0-gf-a0-68.ucode",
+      "bytes": 1533812,
+      "sha256": "08f78a57bd7052e07c2f597a0f22f5cd214eaf9f215912a467cdc2c1a1ae127d",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-so-a0-gf-a0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-so-a0-gf-a0.pnvm",
+      "bytes": 55152,
+      "sha256": "1597d11ad821a8e0c313c8bcac6201522407b10f60c78740bc057fac7f148d62",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "aedadb2c9e6ef9019902837d52c5ceb191603db8ea0a34d522c164250d1e02e9",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-so-a0-gf-a0.pnvm"
+    },
+    {
+      "file": "iwlwifi-so-a0-gf4-a0-68.ucode",
+      "bytes": 1552216,
+      "sha256": "665483f7f4d79235dc0c7cb281a32e49c7a7b8154b30e7891f45965698ba875c",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-so-a0-gf4-a0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-so-a0-gf4-a0.pnvm",
+      "bytes": 27860,
+      "sha256": "e55640e849b16a387895807c18fa3c73f6750aa4721eb7a1070739a316e5e20e",
+      "status": "updated-compatible-pnvm",
+      "previous_sha256": "97c141b1201b538a30bb5e038fbd9af6141118b3148d78dd6fedf27287b0fd4e",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-so-a0-gf4-a0.pnvm"
+    },
+    {
+      "file": "iwlwifi-so-a0-hr-b0-68.ucode",
+      "bytes": 1429192,
+      "sha256": "1550c08c54ae779ae3d3a6d5e99a4239af2ef99c8404463a0869cd242a806ba0",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-so-a0-hr-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-so-a0-jf-b0-68.ucode",
+      "bytes": 1378284,
+      "sha256": "d152ddb16a12582216efa70375764eabc506146422c27e08bf082f66a3e8cab0",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-so-a0-jf-b0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-ty-a0-gf-a0-68.ucode",
+      "bytes": 1494304,
+      "sha256": "6cbc5c1d375e901c7cf57b2151cdb661b39157112884bb7d12ded69c210375eb",
+      "status": "retained-compatible-api68",
+      "source": "https://gitlab.com/OpenIntelWireless/itlwm/raw/2.4.0/itc/fw/iwlwifi-ty-a0-gf-a0-68.ucode"
+    },
+    {
+      "file": "iwlwifi-ty-a0-gf-a0.pnvm",
+      "bytes": 55020,
+      "sha256": "9ec7f36114c68d518f6c34212c3e7959ff60be0d1fae8e774a70cf6d9b7159fd",
+      "status": "active-api89-pending-device-test",
+      "previous_sha256": "9697e327f8171454b3c19b1ec9449753d5b934d4e91722f469616818a6d477b0",
+      "source": "linux-firmware main, paired pnvm for ty-a0-gf-a0-89 build A67023B2"
+    },
+    {
+      "file": "iwm-3160-17",
+      "bytes": 918268,
+      "sha256": "0e893c1ed74c3186047508e93442b2d71a07dd5fac00d9dbdb68f34407d7be14",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-3160-17.ucode"
+    },
+    {
+      "file": "iwm-3168-29",
+      "bytes": 1036288,
+      "sha256": "3afae7bf4bb5fbb83a895ec7ad097b9fd20b7d8794f405c2823cbea5284e65c3",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-3168-29.ucode"
+    },
+    {
+      "file": "iwm-7260-17",
+      "bytes": 1049340,
+      "sha256": "5d81a6003df0228a497ad27f916ba2c979614b4c439b0f45a5f2873dc0607fe8",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-7260-17.ucode"
+    },
+    {
+      "file": "iwm-7265-17",
+      "bytes": 1180412,
+      "sha256": "91f699308f102a9ed90217d813bfdb355464ece958a4f8ac96bba5e9d77fe870",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-7265-17.ucode"
+    },
+    {
+      "file": "iwm-8000C-36",
+      "bytes": 2425084,
+      "sha256": "479931721f5e168d69d67c297c11738acd75da390adb94f96030a1055f4cf57a",
+      "status": "updated-compatible-legacy",
+      "previous_sha256": "a830767818a47b5c51ae3a763fa7a65b03703ce38d3ef5918d8cd7ba82859c64",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-8000C-36.ucode"
+    },
+    {
+      "file": "iwm-8265-36",
+      "bytes": 2432528,
+      "sha256": "1336afcd028ed094d1fe33893c84c273bb5711be52970040344a75a12f276d56",
+      "status": "updated-compatible-legacy",
+      "previous_sha256": "d7d84c9b6a3b1976acb97a2bec7102e24a6b5d794110c0dcbd107ab5d9877e5f",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-8265-36.ucode"
+    },
+    {
+      "file": "iwm-9000-46",
+      "bytes": 1519568,
+      "sha256": "9a0c5d938646942f9798e6212579c25771e4bb44301cd409b82abe361ca2c3e0",
+      "status": "updated-compatible-legacy",
+      "previous_sha256": "d69ab6a3775aaf9424455fb99fe1327f7407aaf26b7711cc699536bfb71b25e5",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode"
+    },
+    {
+      "file": "iwm-9260-46",
+      "bytes": 1490508,
+      "sha256": "05f4c12514fddfd56fea660b3d2eb6b6e6f4a87a324d5d40464050312ddca911",
+      "status": "updated-compatible-legacy",
+      "previous_sha256": "a1579ff68f9b418f02ddba106429c65098f3a5f7d61ee292f23e0c53172b5bbd",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode"
+    },
+    {
+      "file": "iwn-1000",
+      "bytes": 337520,
+      "sha256": "8e5fae67b9b84d90fd806fb907707af0ede479351848547fbe8cdf1d74005f2b",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-1000-5.ucode"
+    },
+    {
+      "file": "iwn-105",
+      "bytes": 689680,
+      "sha256": "1cb5c90756de33f044ebf82e0a9295f73534577d6b011be3b79df98412880487",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-105-6.ucode"
+    },
+    {
+      "file": "iwn-135",
+      "bytes": 701228,
+      "sha256": "db87dd4a4307bf5b553de80dd135598319fc6c8133dac8cc8d1673e9c27f5ee1",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-135-6.ucode"
+    },
+    {
+      "file": "iwn-2000",
+      "bytes": 695876,
+      "sha256": "f026eed05503e1fe752bebcd1e0a03aed79d0da757ae69d7dea82295036f1f82",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-2000-6.ucode"
+    },
+    {
+      "file": "iwn-2030",
+      "bytes": 707392,
+      "sha256": "8d84a8cbdaa1fd12917a8b65a08d4ba59fae1d578444389fcf5982193e3e8b9d",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-2030-6.ucode"
+    },
+    {
+      "file": "iwn-4965",
+      "bytes": 187972,
+      "sha256": "4c7a8faeb1ed8ae5f9b24d5282373ceb44283b220a064fc0ee1a668a4506cdde",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-4965-2.ucode"
+    },
+    {
+      "file": "iwn-5000",
+      "bytes": 340696,
+      "sha256": "da259ae4b436f4d166aad2139f23694c2737e25288095140a1809d60fe676247",
+      "status": "updated-compatible-legacy",
+      "previous_sha256": "1978e225e29e3fa3a628ec965ce180c04580a75792224711f18d809df9283df6",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-5000-5.ucode"
+    },
+    {
+      "file": "iwn-5150",
+      "bytes": 337400,
+      "sha256": "590d631088ad606a59318ba123dc744a02366d9dad84196ee5b078ca286ba749",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-5150-2.ucode"
+    },
+    {
+      "file": "iwn-6000",
+      "bytes": 454608,
+      "sha256": "5babe59eda1022a45b2ae0460e13302eff0b3575b776e86fa68e50dfce62f94f",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-6000-4.ucode"
+    },
+    {
+      "file": "iwn-6005",
+      "bytes": 677296,
+      "sha256": "9c435c7f413ff2ff1320604c68beb6e8239bb93522dc4b7c02c8cc94a393d88a",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-6000g2a-6.ucode"
+    },
+    {
+      "file": "iwn-6030",
+      "bytes": 679436,
+      "sha256": "49f2408828b9b8ea3818f487a7c0b736d13879d4fcd21cf1082d41e03fb00e4f",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-6000g2b-6.ucode"
+    },
+    {
+      "file": "iwn-6050",
+      "bytes": 469780,
+      "sha256": "aff6b154449646db106b85c7a086ddae30913ebdc499228a9d0be8d523dfcac1",
+      "status": "verified-current-compatible",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-6050-5.ucode"
+    },
+    {
+      "file": "iwlwifi-ty-a0-gf-a0-89.ucode",
+      "bytes": 1679180,
+      "sha256": "ecea9a005669b81279eef906bfdd62cd8a0356e73dfa01901a16b3aae4356dc8",
+      "status": "active-api89-pending-device-test",
+      "previous_sha256": "792478ef7752595525379a5068e2d47e310a2c344636b7df866c54746ced1dc0",
+      "source": "linux-firmware main, core86 signed_remote build A67023B2 (replaces B20DCD1F, which reproduces upstream kernel bug 222185)"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0-c107.ucode",
+      "bytes": 2143296,
+      "sha256": "cb33a383c65f3bc3bb19db319f50eedcae07c2ea2e53bfb4c88173d0b51144ed",
+      "status": "core107-adapted",
+      "source": "linux-firmware 20261124 (core 107, GL/BZ)"
+    },
+    {
+      "file": "iwlwifi-gl-c0-fm-c0-c109.ucode",
+      "bytes": 2079912,
+      "sha256": "36cead095dd046d9f8718684ced09215e478ef09a49ba5ceb759a31e978021d8",
+      "status": "core109-adapted",
+      "source": "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/main/intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode (build core24.90-59:b165461c)"
+    },
+    {
+      "file": "iwlwifi-bz-b0-fm-c0-c107.ucode",
+      "bytes": 2164040,
+      "sha256": "75117e1bc7139e1aae3aff8af24a1118ad3f286e9473b547bedfde29868044d1",
+      "status": "core107-adapted",
+      "source": "linux-firmware 20261124 (core 107, GL/BZ)"
+    }
+  ],
+  "audit_note": "2026-11-29: LINK_CONFIG v9 gate and the c109 blob were ported onto the pmfix 2.5.3 baseline. c109 sha256 36cead09...78021d8 (core24.90-59, 2,079,912 B); c107 sha cb33a383...0b51144ed remains the verified fallback. Arrays are stored zlib-compressed in FwBinary.cpp to satisfy the driver's inflate load path."
+}
