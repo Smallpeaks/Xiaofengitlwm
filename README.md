@@ -328,13 +328,6 @@ PCI 厂商 ID 固定为 Intel `0x8086`；下表 `设备 ID` 为 PCI Device ID。
 - GoldenGate（macOS 27）复用 27 SDK 软链；deployment target 保持 10.15。
 - 全量编译：`bash build_all272.sh`（11 个目标，Release 配置，逐个记录 `BUILD SUCCEEDED` / 错误首条）。
 
-### 9.2 装机步骤（OC / EFI）
-
-1. 备份 EFI 现网 kext 与 `config.plist`（本版备份目录：`装机备份-2026-12-06-2.7.2-c109修复前/`）。
-2. 将对应系统目标的 `AirportItlwm.kext` 拷入 `EFI/OC/Kexts/`；FAT32 分区拷入时清除 `._*` 与 `.DS_Store` 元数据。
-3. `config.plist` 的 `Kernel → Add` 中保持对应 kext 条目（本版未改动 config.plist）。
-4. **手动重启**；重启回来后再做复核（驱动不主动重启 / 关机 / 睡眠）。
-
 
 ---
 
